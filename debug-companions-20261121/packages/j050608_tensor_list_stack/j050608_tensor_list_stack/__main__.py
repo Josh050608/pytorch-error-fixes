@@ -1,0 +1,11 @@
+import torch
+original = torch.arange(18, dtype=torch.float32).reshape(3, 2, 3)
+parts = list(original)
+print("list shapes:", [tuple(x.shape) for x in parts])
+stacked = torch.stack(parts, dim=0)
+concatenated = torch.cat(parts, dim=0)
+assert stacked.shape == (3, 2, 3)
+assert concatenated.shape == (6, 3)
+assert torch.equal(stacked, original)
+print("stack/cat:", stacked.shape, concatenated.shape)
+print("single pixel:", parts[0][0, 0].item())
