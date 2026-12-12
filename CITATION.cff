@@ -1,0 +1,12 @@
+cff-version: "1.2.0"
+message: "Cite the specific example and commit you used."
+title: "PyTorch Error Fixes — Companion Code"
+type: software
+authors:
+  - name: "Josh050608"
+    website: "https://github.com/Josh050608"
+repository-code: "https://github.com/Josh050608/pytorch-error-fixes"
+abstract: "Companion examples and diagnostic functions for PyTorch troubleshooting articles."
+keywords:
+  - pytorch
+  - debugging
